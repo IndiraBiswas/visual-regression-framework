@@ -1,0 +1,4 @@
+id,name,path,liveUrl,devUrl,maskSelectors
+homepage,WordPress Home Page,/,https://live.example.com/,https://dev.example.com/,"#wpadminbar;.cookie-notice;.hero-carousel;time"
+contact-page,WordPress Contact Us Page,/contact/,https://live.example.com/contact/,https://dev.example.com/contact/,"#wpadminbar;#gdpr-banner;iframe[src*=\"map\"]"
+about-page,WordPress About Us Page,/about/,https://live.example.com/about/,https://dev.example.com/about/,"#wpadminbar;.team-carousel"

@@ -1,0 +1,8 @@
+node_modules/
+test-results/
+playwright-report/
+*-snapshots/
+visual-details/
+visual-summary.html
+visual-summary.csv
+.env

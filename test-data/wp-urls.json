@@ -1,0 +1,26 @@
+[
+  {
+    "id": "homepage",
+    "name": "WordPress Home Page",
+    "path": "/",
+    "liveUrl": "https://live.example.com/",
+    "devUrl": "https://dev.example.com/",
+    "maskSelectors": ["#wpadminbar", ".cookie-notice", ".hero-carousel", "time"]
+  },
+  {
+    "id": "contact-page",
+    "name": "WordPress Contact Us Page",
+    "path": "/contact/",
+    "liveUrl": "https://live.example.com/contact/",
+    "devUrl": "https://dev.example.com/contact/",
+    "maskSelectors": ["#wpadminbar", "#gdpr-banner", "iframe[src*=\"map\"]"]
+  },
+  {
+    "id": "about-page",
+    "name": "WordPress About Us Page",
+    "path": "/about/",
+    "liveUrl": "https://live.example.com/about/",
+    "devUrl": "https://dev.example.com/about/",
+    "maskSelectors": ["#wpadminbar", ".team-carousel"]
+  }
+]

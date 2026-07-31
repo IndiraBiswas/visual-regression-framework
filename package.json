@@ -1,0 +1,23 @@
+{
+  "name": "visual-regression-framework",
+  "version": "1.0.0",
+  "description": "Data-driven Playwright visual regression testing framework (Dev vs Live matching)",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:desktop": "playwright test tests/desktop/",
+    "test:mobile": "playwright test tests/mobile/",
+    "test:dual": "VISUAL_MODE=dual-context playwright test",
+    "update-snapshots": "VISUAL_MODE=dual-context playwright test --update-snapshots",
+    "report": "playwright show-report",
+    "summary-report": "npx tsx scripts/generate-summary-report.ts",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^20.17.10",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.4.5"
+  }
+}
